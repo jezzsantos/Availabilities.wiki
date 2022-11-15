@@ -85,5 +85,9 @@ var availableSlot = new TimeSlot(slot.Start.ToNextOrCurrentQuarterHour(), slot.D
 * Fully overlapping
 * Fully underlapping
 * Precisely overlapping (Matching both start and end)
+* Precisely overlapping the start of an availability but ends halfway through
+* Slot starts at the start of the availability and end halfway through the availability
+* Slot starts halfway through availability and precisely ends at the end of the availability
+
 * Then next function.
 
